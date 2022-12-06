@@ -235,4 +235,31 @@ called when a command was called by a user that was blocked using a chat filter 
 * file_unique_id - int
 * media_group_id - int ( unical indificator of Album )
 
-##
+## Keyboard
+
+params:
+
+1. inline_keyboard_button - array of KButton
+2. resize - bool
+3. one_time - bool
+4. selective - bool
+
+methods:
+
+**add_button**
+
+params:
+1. button - KButton object
+
+returns:
+None
+
+to use Keyboard in send_message or reply, just insert a class object into the function parameters
+
+## KButton
+
+params:
+
+1. text - str 
+2. url - str ( optional )
+3. callback_data - str ( optional ) ( data that you can get, when the user click on this button )
